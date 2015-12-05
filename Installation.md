@@ -1,1 +1,1 @@
-Please reference the INSTALL.txt file in the root directory for installation details. 
+This app is tested with the windows platform. It's possible this app will work on other platforms. Please reference the INSTALL.txt file in the root directory for installation details. 
