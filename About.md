@@ -1,0 +1,1 @@
+This is a python command line tool which crawls craigslist for cars given the user search parameters and filters the cars which are above a given price variance where the price variance is calculated from the kelley blue book price. 
