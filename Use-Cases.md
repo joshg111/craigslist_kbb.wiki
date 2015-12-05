@@ -3,6 +3,7 @@ The following are some examples of typical use cases. The use cases will be call
 
 # Script Parameters
 This is just the output of the help section for the script. 
+
 \>\> python driver.py --help
 usage: driver.py [-h] [-e [0-99]] [--min_price MIN_PRICE]
                  [--max_price MAX_PRICE] [--min_year MIN_YEAR]
