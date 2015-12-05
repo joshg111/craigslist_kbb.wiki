@@ -43,23 +43,23 @@ optional arguments:
 
 = Use Cases
 
-1. To search for a Honda Civic. 
+* To search for a Honda Civic. 
 >> python driver.py Honda+Civic
 
-2. To search for a Honda Civic, Honda Accord, Toyota Corolla, and Toyota Camry. 
+* To search for a Honda Civic, Honda Accord, Toyota Corolla, and Toyota Camry. 
 Note: This will take a few minutes since these are popular cars. There will be a few hundred postings to filter. Also, this will be fairly process intensive. It is recommended that you close all other running applications. 
 
 >> python driver.py Honda+Civic Honda+Accord Toyota+Corolla Toyota+Camry
 
-3. It's possible to search based on only the model. This may be useful if you don't care if the vehicle is a car or truck etc. You may just want the cheapest vehicle you can find. To search for all Honda's and Toyota's. 
+* It's possible to search based on only the model. This may be useful if you don't care if the vehicle is a car or truck etc. You may just want the cheapest vehicle you can find. To search for all Honda's and Toyota's. 
 
 >> python driver.py Honda Toyota
 
-4. I noticed that suv's often times are all around 50% or more above the kelley blue book price. When searching for cars like this you will need to increase the price variance which is set at 15% by default. To search for toyota land cruiser wagons with a 60% price variance. 
+* I noticed that suv's often times are all around 50% or more above the kelley blue book price. When searching for cars like this you will need to increase the price variance which is set at 15% by default. To search for toyota land cruiser wagons with a 60% price variance. 
 
 >> python driver.py -e 60 toyota+land+cruiser+wagon
 
-5. When searching for a vehicle you may only be interested in a particular year range, price range, or millage range. Here's an example for finding a toyota camry which is between 2010-2015, $0-$12000 dollars, and has maximum 80,000 miles. 
+* When searching for a vehicle you may only be interested in a particular year range, price range, or millage range. Here's an example for finding a toyota camry which is between 2010-2015, $0-$12000 dollars, and has maximum 80,000 miles. 
 
 >> python driver.py --min_year 2010 --max_year 2015 --max_price 12000 --max_miles 80000 toyota+camry
 
