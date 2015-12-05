@@ -44,24 +44,24 @@ optional arguments:
 = Use Cases
 
 * To search for a Honda Civic. 
-(({ python driver.py Honda+Civic}))
+    >> python driver.py Honda+Civic
 
 * To search for a Honda Civic, Honda Accord, Toyota Corolla, and Toyota Camry. 
 Note: This will take a few minutes since these are popular cars. There will be a few hundred postings to filter. Also, this will be fairly process intensive. It is recommended that you close all other running applications. 
 
->> python driver.py Honda+Civic Honda+Accord Toyota+Corolla Toyota+Camry
+    >> python driver.py Honda+Civic Honda+Accord Toyota+Corolla Toyota+Camry
 
 * It's possible to search based on only the model. This may be useful if you don't care if the vehicle is a car or truck etc. You may just want the cheapest vehicle you can find. To search for all Honda's and Toyota's. 
 
->> python driver.py Honda Toyota
+    >> python driver.py Honda Toyota
 
 * I noticed that suv's often times are all around 50% or more above the kelley blue book price. When searching for cars like this you will need to increase the price variance which is set at 15% by default. To search for toyota land cruiser wagons with a 60% price variance. 
 
->> python driver.py -e 60 toyota+land+cruiser+wagon
+    >> python driver.py -e 60 toyota+land+cruiser+wagon
 
 * When searching for a vehicle you may only be interested in a particular year range, price range, or millage range. Here's an example for finding a toyota camry which is between 2010-2015, $0-$12000 dollars, and has maximum 80,000 miles. 
 
->> python driver.py --min_year 2010 --max_year 2015 --max_price 12000 --max_miles 80000 toyota+camry
+    >> python driver.py --min_year 2010 --max_year 2015 --max_price 12000 --max_miles 80000 toyota+camry
 
 = Results
 To read the results of the command open the items.jl file found in the root directory, that's the one with the driver.py script. A single result is printed on one line in json format. A single result will give you some info about the car: make, model, craigslist price, kelley blue book price, year, milllage, condition. The most important attribute is the "percent_above_kbb" attribute which tells you the price variance. If the percentage is negative that means the car is under kelley blue book price. The result gives you the craigslist and kelley blue book link for the car. You will want to double check the kelley blue book link and verify the price on the site matches the one found by the program since I have to use some OCR for this. Also, you should make sure all of the kelley blue book attributes match the ones found in craigslist. I found it was hard to incorporate vehicle styles found in craigslist since styles are not given as a core attribute in craigslist, but they do drastically change the value of the vehicle. 
