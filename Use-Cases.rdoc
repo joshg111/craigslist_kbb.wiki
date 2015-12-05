@@ -44,7 +44,7 @@ optional arguments:
 = Use Cases
 
 * To search for a Honda Civic. 
->> python driver.py Honda+Civic
+(({ python driver.py Honda+Civic}))
 
 * To search for a Honda Civic, Honda Accord, Toyota Corolla, and Toyota Camry. 
 Note: This will take a few minutes since these are popular cars. There will be a few hundred postings to filter. Also, this will be fairly process intensive. It is recommended that you close all other running applications. 
