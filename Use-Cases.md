@@ -6,38 +6,38 @@ This is just the output of the help section for the script.
 
 > \>\>python driver.py --help
 
-usage: driver.py [-h] [-e [0-99]] [--min_price MIN_PRICE]
-                 [--max_price MAX_PRICE] [--min_year MIN_YEAR]
-                 [--max_year MAX_YEAR] [--min_miles MIN_MILES]
-                 [--max_miles MAX_MILES] [--transmission {automatic,manual}]
-                 make_model [make_model ...]
+>usage: driver.py [-h] [-e [0-99]] [--min_price MIN_PRICE]
+>                 [--max_price MAX_PRICE] [--min_year MIN_YEAR]
+>                 [--max_year MAX_YEAR] [--min_miles MIN_MILES]
+>                 [--max_miles MAX_MILES] [--transmission {automatic,manual}]
+>                 make_model [make_model ...]
 
-Find deals on craigslist cars by comparing the price to kelley blue book.
+>Find deals on craigslist cars by comparing the price to kelley blue book.
 
-positional arguments:
-  make_model            The make model of the cars. Models are optional. Ex:
-                        Honda Nissan+Altima toyota+land+cruiser+wagon. This
-                        example will search on all Honda's, Nissan Altimas,
-                        and Toyota land cruiser wagon's
+>positional arguments:
+>  make_model            The make model of the cars. Models are optional. Ex:
+>                        Honda Nissan+Altima toyota+land+cruiser+wagon. This
+>                        example will search on all Honda's, Nissan Altimas,
+>                        and Toyota land cruiser wagon's
 
-optional arguments:
-  -h, --help            show this help message and exit
-  -e [0-99], --excess_price [0-99]
-                        The maximum percentage the craigslist price can exceed
-                        the kelley blue book price. (default: 15)
-  --min_price MIN_PRICE
-                        The minimum price of the car. (default: 0)
-  --max_price MAX_PRICE
-                        The maximum price of the car. (default: 11000)
-  --min_year MIN_YEAR   The minimum year of the car. (default: 2000)
-  --max_year MAX_YEAR   The maximum year of the car. (default: 2014)
-  --min_miles MIN_MILES
-                        The minimum number of miles on the car. (default: 0)
-  --max_miles MAX_MILES
-                        The maximum number of miles on the car. (default:
-                        140000)
-  --transmission {automatic,manual}
-                        The transmission type of the car. (default: automatic)>
+>optional arguments:
+>  -h, --help            show this help message and exit
+>  -e [0-99], --excess_price [0-99]
+>                        The maximum percentage the craigslist price can exceed
+>                        the kelley blue book price. (default: 15)
+>  --min_price MIN_PRICE
+>                        The minimum price of the car. (default: 0)
+>  --max_price MAX_PRICE
+>                        The maximum price of the car. (default: 11000)
+>  --min_year MIN_YEAR   The minimum year of the car. (default: 2000)
+>  --max_year MAX_YEAR   The maximum year of the car. (default: 2014)
+>  --min_miles MIN_MILES
+>                        The minimum number of miles on the car. (default: 0)
+>  --max_miles MAX_MILES
+>                        The maximum number of miles on the car. (default:
+>                        140000)
+>  --transmission {automatic,manual}
+>                        The transmission type of the car. (default: automatic)
 
 
 
