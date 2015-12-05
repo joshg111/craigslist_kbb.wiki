@@ -1,4 +1,4 @@
-# Overview
+= Overview 
 The following are some examples of typical use cases. The use cases will be calling the driver.py script. Below I show the various parameters this script takes. When the script finishes you will need to open the items.jl to see the results. I will explain the result output below. 
 
 # Script Parameters
@@ -41,7 +41,7 @@ optional arguments:
 
 
 
-# Use Cases
+= Use Cases
 
 1. To search for a Honda Civic. 
 >> python driver.py Honda+Civic
@@ -63,5 +63,5 @@ Note: This will take a few minutes since these are popular cars. There will be a
 
 >> python driver.py --min_year 2010 --max_year 2015 --max_price 12000 --max_miles 80000 toyota+camry
 
-# Results
+= Results
 To read the results of the command open the items.jl file found in the root directory, that's the one with the driver.py script. A single result is printed on one line in json format. A single result will give you some info about the car: make, model, craigslist price, kelley blue book price, year, milllage, condition. The most important attribute is the "percent_above_kbb" attribute which tells you the price variance. If the percentage is negative that means the car is under kelley blue book price. The result gives you the craigslist and kelley blue book link for the car. You will want to double check the kelley blue book link and verify the price on the site matches the one found by the program since I have to use some OCR for this. Also, you should make sure all of the kelley blue book attributes match the ones found in craigslist. I found it was hard to incorporate vehicle styles found in craigslist since styles are not given as a core attribute in craigslist, but they do drastically change the value of the vehicle. 
