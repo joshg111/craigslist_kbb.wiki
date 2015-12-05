@@ -1,0 +1,1 @@
+There are many cars posted on craigslist which are priced significantly higher than the target kelley blue book price. This tool aspires to search and filter hundreds or thousands of cars in a matter of minutes returning the cars which are within the upper bound of a desired price variance. 
